@@ -1,0 +1,19 @@
+{
+  "name": "wordles",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Custom-vocabulary Wordle trainer and English spelling practice tool in the browser",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vitest": "^3.0.9"
+  }
+}
