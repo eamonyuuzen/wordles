@@ -3,9 +3,9 @@ import type { WordDeck } from '../core/types';
 export const BUILTIN_DECKS: WordDeck[] = [
   {
     id: 'junior',
-    name: '基础核心词',
-    subtitle: '初中 / 轻松热身 · 4~6 字母常见词',
-    icon: '🌱',
+    name: '基础词',
+    subtitle: '4–6 字母常见词',
+    icon: '',
     category: 'builtin',
     words: [
       { word: 'apple', pos: 'n.', meaning: '苹果' },
@@ -48,9 +48,9 @@ export const BUILTIN_DECKS: WordDeck[] = [
   },
   {
     id: 'daily',
-    name: '四六级 / 进阶词',
-    subtitle: '日常阅读与考试高频 · 5~9 字母',
-    icon: '📘',
+    name: '进阶词',
+    subtitle: '四六级与日常阅读 · 5–9 字母',
+    icon: '',
     category: 'builtin',
     words: [
       { word: 'achieve', pos: 'v.', meaning: '实现；达到' },
@@ -87,9 +87,9 @@ export const BUILTIN_DECKS: WordDeck[] = [
   },
   {
     id: 'developer',
-    name: '程序员英语',
-    subtitle: '后端 / 系统 / 工程高频词',
-    icon: '💻',
+    name: '程序员词',
+    subtitle: '后端、系统与常见研发术语',
+    icon: '',
     category: 'builtin',
     words: [
       { word: 'async', pos: 'adj.', meaning: '异步的' },
@@ -132,9 +132,9 @@ export const BUILTIN_DECKS: WordDeck[] = [
   },
   {
     id: 'academic',
-    name: '科研 / 论文词',
-    subtitle: 'AI / 建模 / 论文写作高频词',
-    icon: '🔬',
+    name: '论文词',
+    subtitle: '建模、实验与论文写作高频词',
+    icon: '',
     category: 'builtin',
     words: [
       { word: 'ablation', pos: 'n.', meaning: '消融实验' },
